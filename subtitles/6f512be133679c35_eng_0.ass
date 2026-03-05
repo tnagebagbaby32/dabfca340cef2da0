@@ -1,0 +1,405 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:04.64,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.24,0:00:08.28,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.36,0:00:11.24,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:12.28,0:00:14.00,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:14.08,0:00:17.40,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.72,0:00:20.60,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.60,0:00:24.76,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.92,0:00:28.68,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.76,0:00:31.16,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.76,0:00:34.76,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.84,0:00:37.12,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.96,0:00:42.68,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:06.88,0:01:08.84,Default,,0,0,0,,{\i1}And our hero{\i0}
+Dialogue: 0,0:01:29.88,0:01:32.00,Default,,0,0,0,,Hey! Help me, quick!
+Dialogue: 0,0:01:32.08,0:01:33.68,Default,,0,0,0,,We're all doomed.
+Dialogue: 0,0:01:33.76,0:01:35.44,Default,,0,0,0,,Let's keep digging our graves…
+Dialogue: 0,0:01:35.52,0:01:37.32,Default,,0,0,0,,Yaya! Distract Adu Du!
+Dialogue: 0,0:01:37.40,0:01:39.20,Default,,0,0,0,,{\i1}Round and round the mulberry bush{\i0}
+Dialogue: 0,0:01:39.28,0:01:40.92,Default,,0,0,0,,Ying! Run!
+Dialogue: 0,0:01:41.00,0:01:42.76,Default,,0,0,0,,Grab the antidote from up there!
+Dialogue: 0,0:01:42.84,0:01:44.68,Default,,0,0,0,,Running Speed!
+Dialogue: 0,0:01:46.24,0:01:47.40,Default,,0,0,0,,Oh, no you don't!
+Dialogue: 0,0:01:49.28,0:01:51.56,Default,,0,0,0,,Food Transformation Blasts!
+Dialogue: 0,0:01:52.08,0:01:54.60,Default,,0,0,0,,Lightning Bolt!
+Dialogue: 0,0:02:14.44,0:02:16.56,Default,,0,0,0,,I can't get any sleep at all!
+Dialogue: 0,0:02:18.20,0:02:19.44,Default,,0,0,0,,Why are you still ringing?
+Dialogue: 0,0:02:27.60,0:02:29.56,Default,,0,0,0,,We are finally approaching Earth.
+Dialogue: 0,0:02:29.64,0:02:31.12,Default,,0,0,0,,Bring the ship to a complete stop!
+Dialogue: 0,0:02:31.20,0:02:33.36,Default,,0,0,0,,The ship has been stopped.
+Dialogue: 0,0:02:34.60,0:02:38.00,Default,,0,0,0,,We need to get as much information\Nas we can before landing.
+Dialogue: 0,0:02:38.08,0:02:40.08,Default,,0,0,0,,Send a scanning wave to Earth.
+Dialogue: 0,0:02:40.16,0:02:42.84,Default,,0,0,0,,Yes, sir.\NThe scanning wave has been projected.
+Dialogue: 0,0:02:44.68,0:02:46.76,Default,,0,0,0,,Mr. Boss! Wake up, Mr. Boss!
+Dialogue: 0,0:02:49.20,0:02:51.80,Default,,0,0,0,,Annoying alarm clock!\NI thought I destroyed you!
+Dialogue: 0,0:02:52.48,0:02:54.88,Default,,0,0,0,,No. It's me, Probe!\NI'm not an alarm clock!
+Dialogue: 0,0:02:54.96,0:02:57.24,Default,,0,0,0,,What? So, it's just you.
+Dialogue: 0,0:02:57.32,0:02:59.56,Default,,0,0,0,,Why did you wake me up\Nso early in the morning?
+Dialogue: 0,0:02:59.64,0:03:03.00,Default,,0,0,0,,What are you talking about, Mr. Boss?\NIt's already one o'clock!
+Dialogue: 0,0:03:03.08,0:03:06.64,Default,,0,0,0,,One o'clock, shone o'clock. Who cares?
+Dialogue: 0,0:03:06.72,0:03:08.40,Default,,0,0,0,,Why did you wake me up?
+Dialogue: 0,0:03:09.12,0:03:11.92,Default,,0,0,0,,We just detected something strange\Non our radar, Mr. Boss!
+Dialogue: 0,0:03:13.12,0:03:15.48,Default,,0,0,0,,-Something strange?\N-Here, Mr. Boss!
+Dialogue: 0,0:03:19.12,0:03:20.96,Default,,0,0,0,,Don't you recognize that, Mr. Boss?
+Dialogue: 0,0:03:21.04,0:03:23.24,Default,,0,0,0,,Do you think this is a school yearbook?
+Dialogue: 0,0:03:23.32,0:03:25.88,Default,,0,0,0,,How can I recognize it\Nwithout any pictures?
+Dialogue: 0,0:03:25.96,0:03:30.40,Default,,0,0,0,,Boss, according to the data, the scanning\Nwave that was sent by this object
+Dialogue: 0,0:03:30.48,0:03:32.72,Default,,0,0,0,,is similar to our old spaceship.
+Dialogue: 0,0:03:32.80,0:03:34.80,Default,,0,0,0,,What? Are you absolutely sure?
+Dialogue: 0,0:03:34.88,0:03:38.96,Default,,0,0,0,,Of course, Mr. Boss! We observed it\Nfor 12 hours before telling you of this!
+Dialogue: 0,0:03:39.04,0:03:40.32,Default,,0,0,0,,Twelve hours?
+Dialogue: 0,0:03:40.40,0:03:43.48,Default,,0,0,0,,Well, of course.\NWe have to verify it first, Mr. Boss.
+Dialogue: 0,0:03:43.56,0:03:46.68,Default,,0,0,0,,Otherwise, we might get hit by a cup\Nfor no apparent reason.
+Dialogue: 0,0:03:47.44,0:03:49.80,Default,,0,0,0,,Why did I still get hit, Mr. Boss?
+Dialogue: 0,0:03:49.88,0:03:52.20,Default,,0,0,0,,You waited 12 hours to tell me?
+Dialogue: 0,0:03:52.28,0:03:54.64,Default,,0,0,0,,{\i1}If it was a bomb,{\i0}\N{\i1}it would've exploded by now!{\i0}
+Dialogue: 0,0:03:54.72,0:03:56.48,Default,,0,0,0,,But it's not a bomb, Mr. Boss.
+Dialogue: 0,0:03:57.20,0:03:59.16,Default,,0,0,0,,The scanning wave has reached Earth.
+Dialogue: 0,0:04:01.96,0:04:04.20,Default,,0,0,0,,It looks like Earth\Nhas not been destroyed yet.
+Dialogue: 0,0:04:05.76,0:04:06.64,Default,,0,0,0,,What's that?
+Dialogue: 0,0:04:06.72,0:04:10.60,Default,,0,0,0,,According to my data, this signal\Ncomes from Ata Ta Tiga technology.
+Dialogue: 0,0:04:11.76,0:04:15.28,Default,,0,0,0,,This signal must have come from the\Noriginal owner of that antique spaceship.
+Dialogue: 0,0:04:15.36,0:04:18.84,Default,,0,0,0,,Correct. According to my data,\Nthey are currently still on Earth.
+Dialogue: 0,0:04:18.92,0:04:23.28,Default,,0,0,0,,Hack their signal and get me every bit\Nof information you can about them!
+Dialogue: 0,0:04:23.36,0:04:24.56,Default,,0,0,0,,Yes, Master.
+Dialogue: 0,0:04:27.32,0:04:30.68,Default,,0,0,0,,Information downloaded. Invader Adu Du\Nfrom the lower caste Adoi Doi
+Dialogue: 0,0:04:30.76,0:04:33.00,Default,,0,0,0,,is on Earth with his fellow minions.
+Dialogue: 0,0:04:33.08,0:04:35.92,Default,,0,0,0,,Adu Du? From the Adoi Doi caste?
+Dialogue: 0,0:04:36.60,0:04:37.88,Default,,0,0,0,,So, it is you.
+Dialogue: 0,0:04:37.96,0:04:39.52,Default,,0,0,0,,You recognize this creature?
+Dialogue: 0,0:04:40.88,0:04:42.04,Default,,0,0,0,,Of course!
+Dialogue: 0,0:04:42.12,0:04:44.16,Default,,0,0,0,,No wonder I haven't seen him in a while.
+Dialogue: 0,0:04:44.24,0:04:45.96,Default,,0,0,0,,So, that's where you've been hiding!
+Dialogue: 0,0:04:46.04,0:04:48.52,Default,,0,0,0,,I know this Adu Du well!
+Dialogue: 0,0:04:48.60,0:04:53.20,Default,,0,0,0,,He was a mineral waste cleaner\Nin Sector 42 on Ata Ta Tiga!
+Dialogue: 0,0:04:53.28,0:04:55.12,Default,,0,0,0,,A mineral waste cleaner?
+Dialogue: 0,0:04:55.20,0:04:59.28,Default,,0,0,0,,So, Adu Du is part of the lowest caste\Nof Ata Ta Tiga?
+Dialogue: 0,0:04:59.36,0:05:02.68,Default,,0,0,0,,Yes, from the lowest class\Nof the lowest sector!
+Dialogue: 0,0:05:02.76,0:05:04.96,Default,,0,0,0,,Do you know how bad was it for them?
+Dialogue: 0,0:05:05.04,0:05:06.48,Default,,0,0,0,,Do explain, Master.
+Dialogue: 0,0:05:06.56,0:05:11.88,Default,,0,0,0,,Sector 42 was the most affected sector\Nby the Trianglian's attack!
+Dialogue: 0,0:05:12.64,0:05:18.16,Default,,0,0,0,,{\i1}He was thrown into that sector to clean up{\i0}\N{\i1}the remaining mineral waste that was left.{\i0}
+Dialogue: 0,0:05:19.24,0:05:23.24,Default,,0,0,0,,He is such a weakling. No wonder\Nhe has not conquered this tiny planet yet.
+Dialogue: 0,0:05:25.48,0:05:28.36,Default,,0,0,0,,Master, we've just received data\Non all of his minions.
+Dialogue: 0,0:05:28.44,0:05:29.60,Default,,0,0,0,,Project it here!
+Dialogue: 0,0:05:33.24,0:05:36.60,Default,,0,0,0,,Minion one. The first prototype\Nof the destroyer robots.
+Dialogue: 0,0:05:36.68,0:05:40.40,Default,,0,0,0,,How did he manage to get the first\Nprototype of the destroyer robots?
+Dialogue: 0,0:05:40.48,0:05:42.44,Default,,0,0,0,,According to the data and reports,
+Dialogue: 0,0:05:42.52,0:05:46.64,Default,,0,0,0,,{\an8}{\i1}in the year 124 XD,{\i0}\N{\i1}the first destroyer robot was completed.{\i0}
+Dialogue: 0,0:05:46.72,0:05:49.28,Default,,0,0,0,,{\an8}Probe P. Ready for battle!
+Dialogue: 0,0:05:49.36,0:05:51.52,Default,,0,0,0,,{\i1}Everything went smoothly, until…{\i0}
+Dialogue: 0,0:05:54.00,0:05:57.20,Default,,0,0,0,,Transformation mode: Super Probe!
+Dialogue: 0,0:06:00.28,0:06:01.44,Default,,0,0,0,,{\an8}Shoot him!
+Dialogue: 0,0:06:01.52,0:06:03.16,Default,,0,0,0,,{\an8}FAILED
+Dialogue: 0,0:06:03.24,0:06:04.60,Default,,0,0,0,,{\an8}Fire!
+Dialogue: 0,0:06:06.84,0:06:07.92,Default,,0,0,0,,Ouch.
+Dialogue: 0,0:06:08.00,0:06:11.84,Default,,0,0,0,,{\i1}The earliest prototype was scrapped{\i0}\N{\i1}and thrown away into the wastelands.{\i0}
+Dialogue: 0,0:06:12.48,0:06:14.56,Default,,0,0,0,,Ouch! Help!
+Dialogue: 0,0:06:15.36,0:06:18.72,Default,,0,0,0,,{\i1}Adu Du, who happened to be working there,{\i0}\N{\i1}heard the explosion and Probe's voice.{\i0}
+Dialogue: 0,0:06:19.80,0:06:21.96,Default,,0,0,0,,This would make a good food container!
+Dialogue: 0,0:06:22.04,0:06:23.68,Default,,0,0,0,,A food container?
+Dialogue: 0,0:06:26.92,0:06:28.52,Default,,0,0,0,,Why are you crying?
+Dialogue: 0,0:06:28.60,0:06:32.52,Default,,0,0,0,,I'm a destroyer robot, mister,\Nnot a food container robot.
+Dialogue: 0,0:06:33.44,0:06:34.96,Default,,0,0,0,,A destroyer robot?
+Dialogue: 0,0:06:35.04,0:06:37.72,Default,,0,0,0,,{\i1}Adu Du then worked hard to repair Probe.{\i0}
+Dialogue: 0,0:06:38.52,0:06:39.40,Default,,0,0,0,,Done!
+Dialogue: 0,0:06:40.16,0:06:41.84,Default,,0,0,0,,Thank you, Mr. Boss!
+Dialogue: 0,0:06:41.92,0:06:43.32,Default,,0,0,0,,Ready to destroy!
+Dialogue: 0,0:06:43.40,0:06:45.28,Default,,0,0,0,,Here, store this salted fish!
+Dialogue: 0,0:06:45.36,0:06:48.08,Default,,0,0,0,,And also ready to be a food container.
+Dialogue: 0,0:06:48.16,0:06:51.88,Default,,0,0,0,,{\i1}And since that day,{\i0}\N{\i1}they have never been separated.{\i0}
+Dialogue: 0,0:06:51.96,0:06:53.44,Default,,0,0,0,,What a stupid story.
+Dialogue: 0,0:06:53.52,0:06:54.64,Default,,0,0,0,,Don't worry, sir.
+Dialogue: 0,0:06:54.72,0:06:58.60,Default,,0,0,0,,The report says the destroyer robot was\Ndamaged when it got submerged in water.
+Dialogue: 0,0:06:58.68,0:07:01.96,Default,,0,0,0,,{\i1}I am Super Auntie Probe!{\i0}
+Dialogue: 0,0:07:02.04,0:07:03.92,Default,,0,0,0,,The name fits him perfectly.
+Dialogue: 0,0:07:05.56,0:07:08.64,Default,,0,0,0,,He also believes he's a living being\Nand has real emotions!
+Dialogue: 0,0:07:10.24,0:07:11.76,Default,,0,0,0,,An emotional destroyer robot?
+Dialogue: 0,0:07:11.84,0:07:13.56,Default,,0,0,0,,He looks more like a clown robot!
+Dialogue: 0,0:07:13.64,0:07:16.60,Default,,0,0,0,,Agreed, sir. Probe excels in making\Nfunny and slapstick jokes.
+Dialogue: 0,0:07:17.28,0:07:20.36,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:07:21.72,0:07:23.60,Default,,0,0,0,,{\i1}Lies an amazing clan…{\i0}
+Dialogue: 0,0:07:23.68,0:07:25.08,Default,,0,0,0,,Rubbish!
+Dialogue: 0,0:07:25.16,0:07:27.44,Default,,0,0,0,,Tell me more about his other minion?
+Dialogue: 0,0:07:27.52,0:07:30.24,Default,,0,0,0,,The other minion is a computer,\Nmodel XY2000,
+Dialogue: 0,0:07:30.32,0:07:32.92,Default,,0,0,0,,M8000, SIY234,
+Dialogue: 0,0:07:33.00,0:07:35.80,Default,,0,0,0,,and a few other components\Nfrom unknown models.
+Dialogue: 0,0:07:36.76,0:07:37.80,Default,,0,0,0,,How can that be?
+Dialogue: 0,0:07:37.88,0:07:40.88,Default,,0,0,0,,The computer is constructed\Nfrom a combination of various
+Dialogue: 0,0:07:40.96,0:07:44.24,Default,,0,0,0,,electrical appliances, computer\Ncomponents, and bits of cardboard.
+Dialogue: 0,0:07:47.32,0:07:51.80,Default,,0,0,0,,Adu Du, did you actually build the\Ncomputer from recycled garbage?
+Dialogue: 0,0:07:51.88,0:07:53.24,Default,,0,0,0,,You're just a trash looter!
+Dialogue: 0,0:07:54.08,0:07:56.08,Default,,0,0,0,,This Adu Du is worthless.
+Dialogue: 0,0:07:57.20,0:08:03.08,Default,,0,0,0,,But how could a lowlife like him\Nfind this planet with that power source
+Dialogue: 0,0:08:03.16,0:08:04.84,Default,,0,0,0,,and obtain a Power Sphere?
+Dialogue: 0,0:08:04.92,0:08:06.32,Default,,0,0,0,,Contact him immediately!
+Dialogue: 0,0:08:08.88,0:08:11.52,Default,,0,0,0,,Maybe Bago Go is bringing\Nour spaceship back to us?
+Dialogue: 0,0:08:12.16,0:08:14.52,Default,,0,0,0,,-It can't be that, Mr. Boss.\N-Why not?
+Dialogue: 0,0:08:14.60,0:08:16.60,Default,,0,0,0,,I tried contacting him before.
+Dialogue: 0,0:08:16.68,0:08:18.76,Default,,0,0,0,,To buy back our old spaceship.
+Dialogue: 0,0:08:18.84,0:08:20.28,Default,,0,0,0,,And what did he say?
+Dialogue: 0,0:08:20.36,0:08:21.92,Default,,0,0,0,,Well, he said…
+Dialogue: 0,0:08:22.00,0:08:24.52,Default,,0,0,0,,{\i1}I'm so sorry, sir.{\i0}\N{\i1}You are just a second late, sir.{\i0}
+Dialogue: 0,0:08:24.60,0:08:26.72,Default,,0,0,0,,{\i1}I just sold it off!{\i0}
+Dialogue: 0,0:08:27.76,0:08:29.92,Default,,0,0,0,,I was just about to buy it for my boss.
+Dialogue: 0,0:08:30.00,0:08:32.80,Default,,0,0,0,,{\i1}What? For your boss?{\i0}\N{\i1}Did he ask you to buy something?{\i0}
+Dialogue: 0,0:08:32.88,0:08:36.44,Default,,0,0,0,,No. It's his birthday soon, and\NI wanted to give him that as a present.
+Dialogue: 0,0:08:37.04,0:08:38.64,Default,,0,0,0,,You are so kindhearted, sir!
+Dialogue: 0,0:08:38.72,0:08:39.76,Default,,0,0,0,,I am touched!
+Dialogue: 0,0:08:39.84,0:08:44.88,Default,,0,0,0,,My son only gave me\Na pickled fish for my birthday, sir!
+Dialogue: 0,0:08:44.96,0:08:46.48,Default,,0,0,0,,What does he think I am, a cat?
+Dialogue: 0,0:08:46.56,0:08:47.72,Default,,0,0,0,,That's awful.
+Dialogue: 0,0:08:47.80,0:08:49.76,Default,,0,0,0,,{\i1}It hurts my heart, sir.{\i0}
+Dialogue: 0,0:08:49.84,0:08:52.60,Default,,0,0,0,,It tears me up all inside!
+Dialogue: 0,0:08:52.68,0:08:55.84,Default,,0,0,0,,What a shame.\NI'm sad even just hearing it.
+Dialogue: 0,0:08:55.92,0:09:00.28,Default,,0,0,0,,It's all right, sir! I have this idea\Nthat will make your boss happy,
+Dialogue: 0,0:09:00.36,0:09:04.00,Default,,0,0,0,,and that will mean I get to heal\Nmy broken and tattered heart.
+Dialogue: 0,0:09:04.08,0:09:05.56,Default,,0,0,0,,Huh? And how is that?
+Dialogue: 0,0:09:05.64,0:09:06.92,Default,,0,0,0,,It's so easy, sir!
+Dialogue: 0,0:09:07.00,0:09:12.08,Default,,0,0,0,,You just have to buy the Lawn Mower S8000!
+Dialogue: 0,0:09:12.16,0:09:13.48,Default,,0,0,0,,Lawn mower?
+Dialogue: 0,0:09:13.56,0:09:16.56,Default,,0,0,0,,Yes, sir. It's not just any lawn mower.
+Dialogue: 0,0:09:16.64,0:09:20.64,Default,,0,0,0,,This one is using the latest technology.\NGreen technology, sir!
+Dialogue: 0,0:09:21.16,0:09:23.68,Default,,0,0,0,,It doesn't need any fuel.\NCarbon emission-free!
+Dialogue: 0,0:09:24.88,0:09:27.96,Default,,0,0,0,,That's good,\Nbut this place doesn't even have grass.
+Dialogue: 0,0:09:28.04,0:09:29.92,Default,,0,0,0,,That's not a problem, sir.
+Dialogue: 0,0:09:30.00,0:09:33.80,Default,,0,0,0,,This Lawn Mower S8000\Ncomes with grass seeds, sir!
+Dialogue: 0,0:09:33.88,0:09:37.56,Default,,0,0,0,,Scatter them! Wait for the grass to grow!\NThen mow it down!
+Dialogue: 0,0:09:38.72,0:09:41.36,Default,,0,0,0,,That's great!\NIt even comes with grass seeds!
+Dialogue: 0,0:09:41.44,0:09:44.36,Default,,0,0,0,,Of course, sir.\NYour boss is guaranteed to love it!
+Dialogue: 0,0:09:44.44,0:09:45.48,Default,,0,0,0,,Want to know why, sir?
+Dialogue: 0,0:09:45.56,0:09:46.84,Default,,0,0,0,,Why?
+Dialogue: 0,0:09:46.92,0:09:49.24,Default,,0,0,0,,Imagine you're a boss…
+Dialogue: 0,0:09:49.32,0:09:50.80,Default,,0,0,0,,Just imagine it.
+Dialogue: 0,0:09:50.88,0:09:54.52,Default,,0,0,0,,Bosses don't do any work, sir.\NThey just relax, right?
+Dialogue: 0,0:09:54.60,0:09:56.68,Default,,0,0,0,,Like your boss. He just relaxes, right?
+Dialogue: 0,0:09:56.76,0:09:57.60,Default,,0,0,0,,Right!
+Dialogue: 0,0:09:57.68,0:09:59.56,Default,,0,0,0,,It's everyone else that works hard!
+Dialogue: 0,0:09:59.64,0:10:03.04,Default,,0,0,0,,So, it's the same\Nwith the Lawn Mower S8000!
+Dialogue: 0,0:10:03.12,0:10:05.96,Default,,0,0,0,,You don't have to do anything. Just relax.
+Dialogue: 0,0:10:06.04,0:10:09.16,Default,,0,0,0,,And that's why I bought it for you,\NMr. Boss. Just relax.
+Dialogue: 0,0:10:09.24,0:10:12.72,Default,,0,0,0,,Where's the lawn mower?\NYou didn't give me anything that day.
+Dialogue: 0,0:10:12.80,0:10:15.08,Default,,0,0,0,,It just arrived, Mr. Boss! Here it is!
+Dialogue: 0,0:10:15.16,0:10:18.56,Default,,0,0,0,,The intelligent and automatic\NLawn Mower S8000!
+Dialogue: 0,0:10:25.72,0:10:28.12,Default,,0,0,0,,Which school taught you that\Nthis is a lawn mower?
+Dialogue: 0,0:10:28.20,0:10:29.84,Default,,0,0,0,,This is just a goat!
+Dialogue: 0,0:10:30.64,0:10:33.24,Default,,0,0,0,,A goat outside,\Nbut a smart machine inside.
+Dialogue: 0,0:10:33.32,0:10:36.84,Default,,0,0,0,,I have a headache.
+Dialogue: 0,0:10:37.52,0:10:40.16,Default,,0,0,0,,How much did you pay for this goat?
+Dialogue: 0,0:10:41.12,0:10:42.48,Default,,0,0,0,,Not that much, Mr. Boss.
+Dialogue: 0,0:10:42.56,0:10:45.04,Default,,0,0,0,,How much is it for this\Nsmart automatic lawn mower?
+Dialogue: 0,0:10:45.12,0:10:46.68,Default,,0,0,0,,It's really cheap, sir.
+Dialogue: 0,0:10:46.76,0:10:49.60,Default,,0,0,0,,Only nine million dollars\Nand nine cents, sir!
+Dialogue: 0,0:10:49.68,0:10:51.40,Default,,0,0,0,,Wow, that's a lot!
+Dialogue: 0,0:10:51.48,0:10:54.44,Default,,0,0,0,,But don't look at the\Nnine million dollars and nine cents, sir!
+Dialogue: 0,0:10:54.52,0:10:56.68,Default,,0,0,0,,Look at the 90 percent discount, sir.
+Dialogue: 0,0:10:56.76,0:11:00.96,Default,,0,0,0,,This is really cheap. Where else can you\Nget a 90 percent discount at this time?
+Dialogue: 0,0:11:01.04,0:11:02.80,Default,,0,0,0,,It's almost unheard of, sir.
+Dialogue: 0,0:11:02.88,0:11:04.24,Default,,0,0,0,,You're right.
+Dialogue: 0,0:11:04.32,0:11:06.88,Default,,0,0,0,,But it's not like I have\Nnine million dollars.
+Dialogue: 0,0:11:07.72,0:11:08.84,Default,,0,0,0,,But I have nine cents.
+Dialogue: 0,0:11:09.44,0:11:10.96,Default,,0,0,0,,{\i1}That's not a problem, sir.{\i0}
+Dialogue: 0,0:11:11.04,0:11:12.96,Default,,0,0,0,,{\i1}We can pawn…{\i0}
+Dialogue: 0,0:11:13.04,0:11:14.60,Default,,0,0,0,,What did you pawn?
+Dialogue: 0,0:11:15.60,0:11:17.72,Default,,0,0,0,,Cube Fortress?
+Dialogue: 0,0:11:17.80,0:11:20.64,Default,,0,0,0,,You sold off Cube Fortress?
+Dialogue: 0,0:11:20.72,0:11:23.12,Default,,0,0,0,,For this wire-eating goat?
+Dialogue: 0,0:11:24.48,0:11:27.16,Default,,0,0,0,,I'm sorry, Mr. Boss.\NI just wanted to give you a present.
+Dialogue: 0,0:11:28.20,0:11:29.40,Default,,0,0,0,,You are so asking for it!
+Dialogue: 0,0:11:31.88,0:11:33.88,Default,,0,0,0,,{\i1}Oh, my slaves.{\i0}
+Dialogue: 0,0:11:34.40,0:11:37.84,Default,,0,0,0,,{\i1}How fares your preparation{\i0}\N{\i1}of my new home on Earth?{\i0}
+Dialogue: 0,0:11:39.12,0:11:40.44,Default,,0,0,0,,You, Ejo Jo?
+Dialogue: 0,0:11:43.16,0:11:46.92,Default,,0,0,0,,Adu Du From the lower caste, Adoi Doi.
+Dialogue: 0,0:11:48.20,0:11:50.44,Default,,0,0,0,,You know this guy, Mr. Boss?
+Dialogue: 0,0:11:50.52,0:11:52.76,Default,,0,0,0,,How can I not know him?
+Dialogue: 0,0:11:52.84,0:11:58.08,Default,,0,0,0,,He was my former classmate,\Nmy next-door neighbor, and the town bully!
+Dialogue: 0,0:11:58.16,0:12:01.44,Default,,0,0,0,,{\i1}He was the reason{\i0}\N{\i1}I was thrown out of my home{\i0}
+Dialogue: 0,0:12:01.52,0:12:03.88,Default,,0,0,0,,{\i1}and then off Ata Ta Tiga!{\i0}
+Dialogue: 0,0:12:06.00,0:12:09.52,Default,,0,0,0,,{\i1}That was the past.{\i0}\N{\i1}Let us just forget about it.{\i0}
+Dialogue: 0,0:12:10.60,0:12:12.56,Default,,0,0,0,,{\i1}Are you still wearing that old uniform?{\i0}
+Dialogue: 0,0:12:14.88,0:12:16.40,Default,,0,0,0,,{\i1}I guess you were born to do it.{\i0}
+Dialogue: 0,0:12:17.00,0:12:18.44,Default,,0,0,0,,What do you want?
+Dialogue: 0,0:12:18.52,0:12:20.84,Default,,0,0,0,,Like I told you before,
+Dialogue: 0,0:12:20.92,0:12:24.24,Default,,0,0,0,,I want you to prepare my bunker on Earth!
+Dialogue: 0,0:12:24.32,0:12:27.12,Default,,0,0,0,,I have bought your place from Bago Go!
+Dialogue: 0,0:12:27.76,0:12:29.20,Default,,0,0,0,,What?
+Dialogue: 0,0:12:29.28,0:12:31.16,Default,,0,0,0,,Oh my…
+Dialogue: 0,0:12:31.24,0:12:33.32,Default,,0,0,0,,And that's not all that I bought!
+Dialogue: 0,0:12:35.28,0:12:38.04,Default,,0,0,0,,Isn't that our spaceship, Mr. Boss?
+Dialogue: 0,0:12:38.12,0:12:42.40,Default,,0,0,0,,I didn't realize that\NI'd also bought your spaceship.
+Dialogue: 0,0:12:43.88,0:12:45.88,Default,,0,0,0,,It was a bargain.
+Dialogue: 0,0:12:45.96,0:12:48.80,Default,,0,0,0,,Not only did I get this antique spaceship,
+Dialogue: 0,0:12:48.88,0:12:53.00,Default,,0,0,0,,but I also got all of the data\Nabout your operation on Earth!
+Dialogue: 0,0:12:53.92,0:12:56.28,Default,,0,0,0,,What? Did Bago Go tell you everything?
+Dialogue: 0,0:12:56.36,0:13:00.48,Default,,0,0,0,,Bago Go? He doesn't know anything!
+Dialogue: 0,0:13:00.56,0:13:02.80,Default,,0,0,0,,All he cares about is selling his stuff!
+Dialogue: 0,0:13:04.64,0:13:09.20,Default,,0,0,0,,So, you know about my operation\Nto capture all of the goats here on Earth?
+Dialogue: 0,0:13:09.28,0:13:12.56,Default,,0,0,0,,What, do you think I'm an idiot\Nlike you are?
+Dialogue: 0,0:13:12.64,0:13:17.68,Default,,0,0,0,,I know all about your operation\Nto get cocoa energy and the Power Sphere.
+Dialogue: 0,0:13:19.64,0:13:22.08,Default,,0,0,0,,What should we do Probe?
+Dialogue: 0,0:13:22.16,0:13:23.36,Default,,0,0,0,,He knows about this!
+Dialogue: 0,0:13:23.44,0:13:26.24,Default,,0,0,0,,Our effort here on Earth is doomed!
+Dialogue: 0,0:13:27.72,0:13:28.84,Default,,0,0,0,,I know, Mr. Boss!
+Dialogue: 0,0:13:28.92,0:13:32.16,Default,,0,0,0,,We'll lie and tell him\Nour operation is going smoothly!
+Dialogue: 0,0:13:32.24,0:13:34.96,Default,,0,0,0,,{\i1}Hey! Switch off the microphone first!{\i0}
+Dialogue: 0,0:13:35.04,0:13:36.20,Default,,0,0,0,,{\i1}I can still hear you!{\i0}
+Dialogue: 0,0:13:37.44,0:13:39.92,Default,,0,0,0,,It's okay, Mr. Boss,\Nwe'll use sign language!
+Dialogue: 0,0:13:49.12,0:13:51.28,Default,,0,0,0,,What are you trying to do?
+Dialogue: 0,0:13:53.04,0:13:55.96,Default,,0,0,0,,No wonder your operation on Earth failed.
+Dialogue: 0,0:13:56.04,0:13:59.48,Default,,0,0,0,,You've got a team of clowns, not robots!
+Dialogue: 0,0:14:01.32,0:14:02.36,Default,,0,0,0,,Switch it back on!
+Dialogue: 0,0:14:19.12,0:14:22.36,Default,,0,0,0,,We have to hide this microphone.\NWe can't let him listen!
+Dialogue: 0,0:14:22.44,0:14:24.80,Default,,0,0,0,,What are we going to do?
+Dialogue: 0,0:14:24.88,0:14:28.68,Default,,0,0,0,,I know, Mr. Boss! We can try to scare him\Nwith info about BoBoiBoy!
+Dialogue: 0,0:14:30.24,0:14:33.24,Default,,0,0,0,,Let's show him how we were\Nbeaten up by BoBoiBoy!
+Dialogue: 0,0:14:33.32,0:14:35.20,Default,,0,0,0,,Just show him the parts where we lost!
+Dialogue: 0,0:14:35.28,0:14:37.92,Default,,0,0,0,,It looks like we have to lie about this.
+Dialogue: 0,0:14:38.00,0:14:42.24,Default,,0,0,0,,Computer, edit the clips, and make it look\Nlike I was always beaten by BoBoiBoy!
+Dialogue: 0,0:14:42.32,0:14:44.24,Default,,0,0,0,,There's nothing to lie about.
+Dialogue: 0,0:14:44.32,0:14:45.64,Default,,0,0,0,,Poor you.
+Dialogue: 0,0:14:45.72,0:14:48.44,Default,,0,0,0,,Shut up! Make my losses more dramatic.
+Dialogue: 0,0:14:48.52,0:14:50.48,Default,,0,0,0,,Use CGI effects or something.
+Dialogue: 0,0:14:50.56,0:14:53.24,Default,,0,0,0,,Let's scare Ejo Jo\Nso he thinks twice before coming.
+Dialogue: 0,0:14:55.16,0:14:56.48,Default,,0,0,0,,All right, Boss.
+Dialogue: 0,0:14:58.28,0:14:59.76,Default,,0,0,0,,Have you finished talking?
+Dialogue: 0,0:14:59.84,0:15:01.84,Default,,0,0,0,,You! You should turn back now!
+Dialogue: 0,0:15:01.92,0:15:06.44,Default,,0,0,0,,If you don't, you'll get beaten up by this\Nhuman superhero named BoBoiBoy!
+Dialogue: 0,0:15:06.52,0:15:09.24,Default,,0,0,0,,ALL RIGHTS RESERVED ABODE FX
+Dialogue: 0,0:15:18.36,0:15:21.60,Default,,0,0,0,,{\an8}ABODE FX TRIAL VERSION. PLEASE BUY NOW
+Dialogue: 0,0:15:21.68,0:15:24.44,Default,,0,0,0,,Why is it a trial version?
+Dialogue: 0,0:15:24.52,0:15:27.24,Default,,0,0,0,,We don't have the money\Nto buy the full software, Boss.
+Dialogue: 0,0:15:29.12,0:15:32.16,Default,,0,0,0,,Do you think I'm scared of this BoBoiBoy?
+Dialogue: 0,0:15:32.24,0:15:36.12,Default,,0,0,0,,Computer! Get me detailed information\Nabout this BoBoiBoy.
+Dialogue: 0,0:15:36.20,0:15:37.20,Default,,0,0,0,,All right.
+Dialogue: 0,0:15:37.28,0:15:39.60,Default,,0,0,0,,BoBoiBoy has mastered three elements.
+Dialogue: 0,0:15:39.68,0:15:43.36,Default,,0,0,0,,Earth, Wind, and also Lightning.
+Dialogue: 0,0:15:43.44,0:15:46.16,Default,,0,0,0,,Each element is now on its second level.
+Dialogue: 0,0:15:46.24,0:15:50.32,Default,,0,0,0,,Quake, Cyclone, and Thunderstorm.
+Dialogue: 0,0:15:53.08,0:15:54.76,Default,,0,0,0,,Only three elements?
+Dialogue: 0,0:15:54.84,0:15:56.12,Default,,0,0,0,,And only the second level?
+Dialogue: 0,0:15:56.20,0:15:58.80,Default,,0,0,0,,He hasn't even reached his full potential.
+Dialogue: 0,0:15:58.88,0:16:00.60,Default,,0,0,0,,You can't even defeat that?
+Dialogue: 0,0:16:01.44,0:16:04.80,Default,,0,0,0,,{\i1}He won because he was always{\i0}\N{\i1}helped by all of his friends.{\i0}
+Dialogue: 0,0:16:04.88,0:16:06.84,Default,,0,0,0,,So, he has friends?
+Dialogue: 0,0:16:06.92,0:16:09.96,Default,,0,0,0,,Give me all the details\Non BoBoiBoy's friends.
+Dialogue: 0,0:16:10.04,0:16:10.88,Default,,0,0,0,,All right.
+Dialogue: 0,0:16:11.56,0:16:12.84,Default,,0,0,0,,That's Yaya!
+Dialogue: 0,0:16:12.92,0:16:18.20,Default,,0,0,0,,She has the strength of 18,000 elephants\Nand the ability to fly!
+Dialogue: 0,0:16:18.28,0:16:20.40,Default,,0,0,0,,Yes! Like a flying elephant.
+Dialogue: 0,0:16:21.80,0:16:25.88,Default,,0,0,0,,Nonsense!\NHer power is Gravity Manipulation.
+Dialogue: 0,0:16:25.96,0:16:27.52,Default,,0,0,0,,That's why she can fly.
+Dialogue: 0,0:16:27.60,0:16:30.32,Default,,0,0,0,,But how can she punch so hard?
+Dialogue: 0,0:16:30.40,0:16:33.56,Default,,0,0,0,,{\i1}Yaya's power enables her{\i0}\N{\i1}to concentrate the force of gravity{\i0}
+Dialogue: 0,0:16:33.64,0:16:36.20,Default,,0,0,0,,{\i1}and blast it out like a cannon{\i0}\N{\i1}in the form of a punch.{\i0}
+Dialogue: 0,0:16:36.28,0:16:37.76,Default,,0,0,0,,It hurts.
+Dialogue: 0,0:16:38.80,0:16:41.40,Default,,0,0,0,,How could we have gotten\Nthe wrong information?
+Dialogue: 0,0:16:43.72,0:16:45.32,Default,,0,0,0,,{\i1}Maybe because you're pathetic?{\i0}
+Dialogue: 0,0:16:45.40,0:16:48.56,Default,,0,0,0,,And this is Ying.\NHer power is Time Manipulation.
+Dialogue: 0,0:16:49.88,0:16:53.76,Default,,0,0,0,,Time Manipulation?\NDoesn't she have Speed powers?
+Dialogue: 0,0:16:53.84,0:16:55.80,Default,,0,0,0,,{\i1}No wonder you lost.{\i0}
+Dialogue: 0,0:16:55.88,0:16:57.56,Default,,0,0,0,,{\i1}All your information is wrong!{\i0}
+Dialogue: 0,0:16:57.64,0:17:00.92,Default,,0,0,0,,{\i1}Ying's powers help her slow down{\i0}\N{\i1}the time around her,{\i0}
+Dialogue: 0,0:17:01.00,0:17:03.88,Default,,0,0,0,,{\i1}making other objects move{\i0}\N{\i1}at a much slower relative speed.{\i0}
+Dialogue: 0,0:17:03.96,0:17:06.96,Default,,0,0,0,,In reality, she runs at a normal speed.
+Dialogue: 0,0:17:07.04,0:17:09.24,Default,,0,0,0,,{\i1}It's only to others{\i0}\N{\i1}that she seems like she's fast.{\i0}
+Dialogue: 0,0:17:10.28,0:17:13.52,Default,,0,0,0,,Looks like she doesn't even know\Nabout her true powers.
+Dialogue: 0,0:17:13.60,0:17:16.36,Default,,0,0,0,,She can only slow down time\Naround herself!
+Dialogue: 0,0:17:16.44,0:17:19.12,Default,,0,0,0,,How could we have made this mistake!
+Dialogue: 0,0:17:19.20,0:17:20.72,Default,,0,0,0,,This is all you guys' fault!
+Dialogue: 0,0:17:20.80,0:17:25.56,Default,,0,0,0,,Well, you know we only learn\Nfrom the very best.
+Dialogue: 0,0:17:26.48,0:17:27.44,Default,,0,0,0,,That hurts.
+Dialogue: 0,0:17:29.32,0:17:30.24,Default,,0,0,0,,Now, who is this?
+Dialogue: 0,0:17:30.88,0:17:33.08,Default,,0,0,0,,This is Gopal.\NHe can manipulate molecules.
+Dialogue: 0,0:17:33.16,0:17:35.92,Default,,0,0,0,,What? Power to manipulate baskets?
+Dialogue: 0,0:17:36.00,0:17:38.36,Default,,0,0,0,,When has he manipulated a basket?
+Dialogue: 0,0:17:38.44,0:17:40.12,Default,,0,0,0,,He can change things into food!
+Dialogue: 0,0:17:40.20,0:17:43.16,Default,,0,0,0,,{\i1}You're not only pathetic,{\i0}\N{\i1}you're also deaf!{\i0}
+Dialogue: 0,0:17:43.24,0:17:45.48,Default,,0,0,0,,{\i1}Molecules! Not baskets!{\i0}
+Dialogue: 0,0:17:45.56,0:17:48.28,Default,,0,0,0,,Gopal's powers enable him to transform\Nobjects to other objects
+Dialogue: 0,0:17:48.36,0:17:51.12,Default,,0,0,0,,by changing the structure\Nof the molecules.
+Dialogue: 0,0:17:51.20,0:17:53.08,Default,,0,0,0,,But because his mind is always on food,
+Dialogue: 0,0:17:53.16,0:17:57.28,Default,,0,0,0,,he instinctively changes objects into\Nthe food he is thinking about.
+Dialogue: 0,0:17:59.28,0:18:01.36,Default,,0,0,0,,So, he always thinks about food?
+Dialogue: 0,0:18:01.88,0:18:03.72,Default,,0,0,0,,What kind of superhero team is this?
+Dialogue: 0,0:18:04.32,0:18:05.48,Default,,0,0,0,,They're all pathetic!
+Dialogue: 0,0:18:05.56,0:18:06.80,Default,,0,0,0,,There's one more, Boss.
+Dialogue: 0,0:18:06.88,0:18:08.28,Default,,0,0,0,,One more?
+Dialogue: 0,0:18:08.36,0:18:11.52,Default,,0,0,0,,According to recent data,\NBoBoiBoy has a new teammate.
+Dialogue: 0,0:18:11.60,0:18:14.76,Default,,0,0,0,,This is Fang. He can manipulate shadows.
+Dialogue: 0,0:18:14.84,0:18:17.80,Default,,0,0,0,,How many shadow forms can he manipulate?
+Dialogue: 0,0:18:17.88,0:18:20.08,Default,,0,0,0,,Five. Shadow Tiger,
+Dialogue: 0,0:18:20.16,0:18:21.96,Default,,0,0,0,,Shadow Fingers, Shadow Mouse,
+Dialogue: 0,0:18:22.04,0:18:24.88,Default,,0,0,0,,Shadow Eagle, and Shadow Dragon.
+Dialogue: 0,0:18:24.96,0:18:26.32,Default,,0,0,0,,Just five?
+Dialogue: 0,0:18:27.24,0:18:30.64,Default,,0,0,0,,It looks like the superpowers\Nfrom the Power Sphere
+Dialogue: 0,0:18:30.72,0:18:32.72,Default,,0,0,0,,are being wasted by these children.
+Dialogue: 0,0:18:32.80,0:18:35.36,Default,,0,0,0,,{\i1}And you seriously can't beat them, Adu Du?{\i0}
+Dialogue: 0,0:18:35.44,0:18:37.84,Default,,0,0,0,,Hey, you should not look down on them!
+Dialogue: 0,0:18:38.84,0:18:40.36,Default,,0,0,0,,Do you know that
+Dialogue: 0,0:18:40.44,0:18:44.80,Default,,0,0,0,,the Power Sphere Ochobot is among\Nthe strongest Power Spheres ever found?
+Dialogue: 0,0:18:44.88,0:18:46.12,Default,,0,0,0,,So?
+Dialogue: 0,0:18:46.20,0:18:50.60,Default,,0,0,0,,{\i1}So, the potential of the powers{\i0}\N{\i1}should be even greater!{\i0}
+Dialogue: 0,0:18:50.68,0:18:53.20,Default,,0,0,0,,{\i1}As you can see{\i0}\N{\i1}they're wasted on those kids!{\i0}
+Dialogue: 0,0:18:54.00,0:18:56.80,Default,,0,0,0,,You can talk big,\Nyou haven't fought them yet.
+Dialogue: 0,0:18:56.88,0:19:00.24,Default,,0,0,0,,You'll learn your lesson\Nonce BoBoiBoy beats you up!
+Dialogue: 0,0:19:00.92,0:19:03.88,Default,,0,0,0,,{\i1}Him beating me?{\i0}\N{\i1}Do you think I'm weak like you?{\i0}
+Dialogue: 0,0:19:03.96,0:19:05.40,Default,,0,0,0,,{\i1}I came prepared!{\i0}
+Dialogue: 0,0:19:05.48,0:19:09.24,Default,,0,0,0,,-Computer! Activate the destroyer robot!\N-All right, Boss.
+Dialogue: 0,0:19:21.16,0:19:23.28,Default,,0,0,0,,And ready my suit of armor!
+Dialogue: 0,0:19:23.36,0:19:24.88,Default,,0,0,0,,Suit of armor ready.
+Dialogue: 0,0:19:34.92,0:19:36.04,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:19:36.64,0:19:39.40,Default,,0,0,0,,Onwards to Earth! Full speed ahead!
+Dialogue: 0,0:19:39.48,0:19:42.96,Default,,0,0,0,,Roger. Destination, Earth.\NFull speed ahead.
+Dialogue: 0,0:19:43.04,0:19:44.80,Default,,0,0,0,,We're done for, Mr. Boss.
+Dialogue: 0,0:19:44.88,0:19:46.88,Default,,0,0,0,,He'll arrive here at any moment.
+Dialogue: 0,0:19:47.64,0:19:51.20,Default,,0,0,0,,Why are we done for?\NDo you really think I'm afraid of him?
+Dialogue: 0,0:19:51.28,0:19:54.72,Default,,0,0,0,,Didn't you see that, Mr. Boss?\NHe has a scary robot!
+Dialogue: 0,0:19:54.80,0:19:57.44,Default,,0,0,0,,If he shoots at us, we'll be goners,\NMr. Boss!
+Dialogue: 0,0:19:57.52,0:20:00.68,Default,,0,0,0,,That's right. What should we do?
+Dialogue: 0,0:20:02.28,0:20:04.16,Default,,0,0,0,,Oh no! He is already here!
+Dialogue: 0,0:20:04.24,0:20:06.24,Default,,0,0,0,,Open this door!
+Dialogue: 0,0:20:06.32,0:20:08.00,Default,,0,0,0,,Just a moment!
+Dialogue: 0,0:20:14.16,0:20:16.56,Default,,0,0,0,,Now you're scared. It's just me, Mr. Boss!
+Dialogue: 0,0:20:16.64,0:20:19.80,Default,,0,0,0,,This is not the time for jokes!
+Dialogue: 0,0:20:19.88,0:20:22.64,Default,,0,0,0,,-You're so going to get it!\N-Sorry, Mr. Boss!
+Dialogue: 0,0:20:22.72,0:20:25.28,Default,,0,0,0,,I just wanted to help you\Nrelease some stress, Mr. Boss!
+Dialogue: 0,0:20:28.00,0:20:30.88,Default,,0,0,0,,{\i1}Take my hand{\i0}
+Dialogue: 0,0:20:30.96,0:20:34.04,Default,,0,0,0,,{\an8}{\i1}We're going on an adventure{\i0}
+Dialogue: 0,0:20:34.12,0:20:37.60,Default,,0,0,0,,{\an8}{\i1}You'll sure enjoy it somehow{\i0}
+Dialogue: 0,0:20:37.68,0:20:41.20,Default,,0,0,0,,{\an8}{\i1}There's no better time than now{\i0}
+Dialogue: 0,0:20:41.28,0:20:44.40,Default,,0,0,0,,{\i1}Don't be afraid{\i0}
+Dialogue: 0,0:20:44.48,0:20:47.72,Default,,0,0,0,,{\i1}Just leave your doubts behind{\i0}
+Dialogue: 0,0:20:47.80,0:20:51.04,Default,,0,0,0,,{\i1}It's gonna blow your mind{\i0}
+Dialogue: 0,0:20:51.12,0:20:54.56,Default,,0,0,0,,{\i1}Just let it take you away{\i0}
+Dialogue: 0,0:20:54.64,0:20:58.12,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:58.20,0:21:02.80,Default,,0,0,0,,{\i1}C'mon, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:21:02.88,0:21:07.60,Default,,0,0,0,,{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:08.24,0:21:11.20,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:11.28,0:21:14.64,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:14.72,0:21:18.32,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:18.40,0:21:21.48,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:21.56,0:21:24.68,Default,,0,0,0,,{\i1}And I promise at all times{\i0}
+Dialogue: 0,0:21:24.76,0:21:28.08,Default,,0,0,0,,{\i1}I will stay right by your side{\i0}
+Dialogue: 0,0:21:28.16,0:21:30.92,Default,,0,0,0,,{\i1}I'll see you through every time{\i0}
+Dialogue: 0,0:21:31.00,0:21:34.72,Default,,0,0,0,,{\i1}Don't worry, hold on to me tight{\i0}
+Dialogue: 0,0:21:34.80,0:21:37.72,Default,,0,0,0,,{\i1}I will never walk out on you{\i0}
+Dialogue: 0,0:21:37.80,0:21:41.36,Default,,0,0,0,,{\i1}I will never leave!{\i0}
+Dialogue: 0,0:21:41.44,0:21:44.64,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:44.72,0:21:48.00,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:48.08,0:21:51.84,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:51.92,0:21:55.00,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:55.08,0:21:58.76,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:58.84,0:22:00.76,Default,,0,0,0,,Subtitle translation by:
